@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> This project has moved to **[NewPluginsManager in Sunbird-Plugins](https://github.com/ImmortalWhisper/Sunbird-Plugins/tree/main/plugins/NewPluginsManager)**. Find [current downloads and compatibility notes](https://github.com/ImmortalWhisper/Sunbird-Plugins#readme) there. This archive keeps previous releases available.
+
 # NewPluginsManager
 
 Get a Sunbird banner when a new plugin appears in the official Windows catalog. Open the banner or choose **Recent additions** in the plugin settings to see names and descriptions. Install anything you like through Sunbird’s Plugin Catalog.
